@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://charliema.website/sitemap.xml

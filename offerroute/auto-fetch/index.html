@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Fetch — OfferRoute</title>
+<meta name="description" content="Every job board. One search.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OfferRoute">
+<meta property="og:title" content="Auto Fetch — OfferRoute">
+<meta property="og:description" content="Every job board. One search.">
+<meta property="og:image" content="https://charliema.website/offerroute/assets/brand/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Auto Fetch — OfferRoute">
+<meta name="twitter:description" content="Every job board. One search.">
+<meta name="twitter:image" content="https://charliema.website/offerroute/assets/brand/og.png">
+<link rel="icon" href="../assets/brand/favicon.ico" sizes="any">
+<link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css?v=1208g">
+<script src="../assets/site.js?v=1208g" defer></script>
+</head>
+<body data-page="auto-fetch">
+<div data-site-header></div>
+<main id="main" data-widget="icons">
+
+  <!-- Hero: the search counts up across every board -->
+  <section class="fp-hero"><div class="wrap fp-grid">
+    <div class="fp-copy">
+      <div class="fp-kicker"><i data-ic="globe"></i>Auto Fetch</div>
+      <h1>Every job board. <em>One search.</em></h1>
+    </div>
+    <div class="field f-find fp-stage" data-demo="fetch" data-widget="liquid parallax">
+      <span class="sat s1" data-depth="26" data-sat="sun|Today 06:00"></span>
+      <span class="sat s2 warm" data-depth="18" data-sat="building|+ employer career sites"></span>
+    </div>
+  </div></section>
+
+  <!-- Real board names -->
+  <div class="band"><section class="wrap sources" aria-label="Job sources" data-ui>
+    <div class="src-list"><span class="src-chip"><i class="logo sm" style="--c:#2f5f78">in</i>LinkedIn</span><span class="src-chip"><i class="logo sm" style="--c:#a75038">H</i>Handshake</span><span class="src-chip"><i class="logo sm" style="--c:#507484">S</i>SEEK</span><span class="src-chip"><i class="logo sm" style="--c:#6b5b95">JS</i>JobStreet</span><span class="src-chip"><i class="logo sm" style="--c:#8a5a1c">DB</i>JobsDB</span><span class="src-chip more">+ employer career sites</span></div>
+  </section></div>
+
+  <section class="wrap blocks" aria-label="Capabilities">
+    <div class="blk">
+      <div class="blk-t rv" data-widget="reveal"><i data-ic="merge"></i><h3>Duplicates merged</h3><p>One role, one row.</p></div>
+      <div class="field" data-demo="dedupe"></div>
+    </div>
+    <div class="blk">
+      <div class="blk-t rv" data-widget="reveal"><i data-ic="sun"></i><h3>Fresh every morning</h3><p>New roles before you wake.</p></div>
+      <div class="field" data-demo="daily"></div>
+    </div>
+    <div class="blk">
+      <div class="blk-t rv" data-widget="reveal"><i data-ic="building"></i><h3>Career sites too</h3><p>Straight from employers.</p></div>
+      <div class="field" data-demo="careers"></div>
+    </div>
+  </section>
+
+  <!-- Interactive moment: switch boards on and off -->
+  <section class="moment ink" aria-labelledby="mo-h">
+    <div class="wrap">
+      <div class="sec-h rv" data-widget="reveal"><h2 id="mo-h">Pick your <em>boards.</em></h2><span class="hint" data-ui><i data-ic="hand" data-cls="pi"></i>Tap to switch a source</span></div>
+      <div class="field f-find mo-stage"><div data-widget="boards" data-ui></div></div>
+    </div>
+  </section>
+
+  <section class="wrap" data-widget="fpend" data-cmp="boards dedupe" aria-label="Next"></section>
+</main>
+<div data-site-footer></div>
+</body>
+</html>
